@@ -1,0 +1,153 @@
+body{
+font-family:'Poppins',sans-serif;
+}
+
+/* HERO IMAGE */
+
+.hero-img{
+transition:opacity .8s ease, transform 6s ease;
+}
+
+.hero-img.zoom{
+transform:scale(1.08);
+}
+
+/* SLIDER */
+
+.slider-arrow{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:white;
+padding:8px 12px;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+.slider-arrow.left{
+left:10px;
+}
+
+.slider-arrow.right{
+right:10px;
+}
+
+.dot{
+width:10px;
+height:10px;
+border-radius:50%;
+background:#ddd;
+cursor:pointer;
+}
+
+.dot.active{
+background:#f97316;
+}
+
+/* PRODUCTS */
+
+/* PRODUCT IMAGE */
+
+.product-card img{
+width:100%;
+aspect-ratio:1/1;
+object-fit:cover;
+}
+
+.product-card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.product-card:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.product-btn{
+margin-top:15px;
+background:black;
+color:white;
+padding:8px 15px;
+border-radius:6px;
+}
+
+/* GALLERY */
+
+.gallery-img{
+border-radius:12px;
+width:280px;
+height:280px;
+object-fit:cover;
+flex-shrink:0;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:all .8s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* SCROLLBAR */
+
+.scrollbar-hide::-webkit-scrollbar{
+display:none;
+}
+
+
+
+/* MOBILE MENU */
+
+.mobile-menu{
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+background:white;
+display:flex;
+flex-direction:column;
+gap:18px;
+padding:20px;
+transform:translateY(-20px);
+opacity:0;
+pointer-events:none;
+transition:all .35s ease;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.mobile-menu.active{
+transform:translateY(0);
+opacity:1;
+pointer-events:auto;
+}
+
+/* desktop */
+
+@media(min-width:768px){
+
+.mobile-menu{
+position:static;
+transform:none;
+opacity:1;
+pointer-events:auto;
+flex-direction:row;
+padding:0;
+box-shadow:none;
+}
+
+}
+
+.product-btn:hover{
+background:#f97316;
+}
